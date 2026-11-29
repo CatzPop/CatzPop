@@ -187,13 +187,6 @@ Pick up shapes with a magnet, throw them into a hole (aiming is a skill), and gr
 
 </details>
 
-<details>
-<summary><h2>🏁 Off the keyboard</h2></summary>
-
-- Turbocharging and tuning first-gen NA Miatas on a standalone ECU
-
-</details>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8f7bff,50:ff7ac6,100:ffd27a&height=120&section=footer" alt="" width="100%"/>
 </p>
