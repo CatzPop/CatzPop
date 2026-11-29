@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="CatzPop · Developer & owner of Far Beyond LLC" width="100%"/>
+  <img src="assets/banner.svg" alt="Catz · Developer & owner of Far Beyond LLC" width="100%"/>
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 ---
 
-## 🌌 Hi, I'm CatzPop
+## 🌌 Hi, I'm Catz
 
 Developer and owner of **[Far Beyond LLC](https://farbeyond.dev)**, an independent game studio in the US. On my own projects I build Roblox games, Valorant and esports tooling, and streaming tools.
 
