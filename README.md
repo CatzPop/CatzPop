@@ -191,7 +191,6 @@ Pick up shapes with a magnet, throw them into a hole (aiming is a skill), and gr
 <summary><h2>🏁 Off the keyboard</h2></summary>
 
 - Turbocharging and tuning first-gen NA Miatas on a standalone ECU
-- Also playing Satisfactory, Arc Raiders, Where Winds Meet, Clash Royale, Melvor Idle and Cookie Clicker, plus Wii homebrew
 
 </details>
 
