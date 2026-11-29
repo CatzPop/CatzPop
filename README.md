@@ -50,7 +50,7 @@ A multiplayer space game. Every ship is built from up to **hundreds of thousands
 </td>
 <td width="50%" valign="top">
 
-### 🌐 Horizon
+### 🌐 [Horizon](https://horizon.farbeyond.dev/)
 ![](https://img.shields.io/badge/Rust-open_source-dea584?style=flat-square&logo=rust&logoColor=white) ![](https://img.shields.io/badge/license-Apache_2.0-8f7bff?style=flat-square)
 
 A high-performance game server. Game logic runs in plugins that **hot-reload without a restart**, and GORC replicates by distance and relevance.
