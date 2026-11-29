@@ -149,7 +149,7 @@ Pick up shapes with a magnet, throw them into a hole (aiming is a skill), and gr
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 CatzBot 2.0
+### 🤖 [CatzBot 2.0](https://bot.farbeyond.dev/)
 ![](https://img.shields.io/badge/status-private-555?style=flat-square) ![](https://img.shields.io/badge/discord.js-Node_22-5865F2?style=flat-square&logo=discord&logoColor=white)
 
 **A multi-server Discord bot.** Server logging, Twitch live alerts, Valorant patch notes, and a scrim scheduler with RSVPs and Google Calendar sync.
