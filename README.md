@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://farbeyond.dev"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=FF7AC6&center=true&vCenter=true&width=720&lines=Rust+game+servers+that+hot-reload+plugins;Roblox+games+with+ray-traced+black+holes;Multi-POV+VOD+review+for+esports+coaches;A+Valorant+recorder+in+pure+Rust;Performance+first.+Test+everything.+Ship+it." alt="Typing intro"/></a>
+  <a href="https://farbeyond.dev"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=FF7AC6&center=true&vCenter=true&width=720&lines=Rust+game+servers+that+hot-reload+plugins;Roblox+games+in+server-authoritative+Luau;Multi-POV+VOD+review+for+esports+coaches;A+Valorant+recorder+in+pure+Rust;Performance+first.+Test+everything.+Ship+it." alt="Typing intro"/></a>
 </p>
 
 <p align="center">
