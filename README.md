@@ -42,7 +42,7 @@ Pick up shapes with a magnet, throw them into a hole (aiming is a skill), and gr
 - Showpiece: a ray-traced accretion disk with gravitational lensing
 
 #### Pop Town: a cozy social game on Roblox
-Plots and houses, furniture, fishing, cooking, cars, jobs and events. I write all the code; my co-developer **beebaloopy** does the world, UI visuals and sound.
+Plots and houses, furniture, fishing, cooking, cars, jobs and events. I build it together with my co-developer **beebaloopy**.
 
 #### CatzBot 2.0: a multi-server Discord bot *(private)*
 - Server logging, Twitch live alerts, Valorant patch notes, and a scrim scheduler with RSVPs and Google Calendar sync
