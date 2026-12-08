@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Catz · Developer & owner of Far Beyond LLC" width="100%"/>
+  <img src="assets/banner.svg" alt="Catz · Developer & Founder of Far Beyond LLC" width="100%"/>
 </p>
 
 <p align="center">
