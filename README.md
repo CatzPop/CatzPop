@@ -8,7 +8,7 @@
 
 <img src="assets/sec_about.svg" alt="About" width="100%"/>
 
-Developer and owner of **[Far Beyond LLC](https://farbeyond.dev)**, an independent game studio in the US. On my own projects I build Roblox games, Valorant and esports tooling, and streaming tools.
+Developer and Founder of **[Far Beyond LLC](https://farbeyond.dev)**, an independent game studio in the US. On my own projects I build Roblox games, esports tooling, and streaming tools.
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=rust,py,lua,js,nodejs,html,css,cpp,unreal&theme=dark" alt="Rust · Python · Luau · JavaScript/Node · HTML/CSS · C++ (Unreal Engine)"/>
@@ -18,7 +18,7 @@ Developer and owner of **[Far Beyond LLC](https://farbeyond.dev)**, an independe
 
 <img src="assets/sec_fb.svg" alt="Far Beyond LLC" width="100%"/>
 
-I own Far Beyond LLC, the people behind Stars Beyond and Horizon!
+Far Beyond LLC, the people behind Stars Beyond, Horizon, and more!
 
 <table>
 <tr>
