@@ -18,7 +18,7 @@ Developer and owner of **[Far Beyond LLC](https://farbeyond.dev)**, an independe
 
 <img src="assets/sec_fb.svg" alt="Far Beyond LLC" width="100%"/>
 
-I own the studio, and the team builds these projects together. I helped start Stars Beyond and Horizon, and two other devs handle the day-to-day work.
+I own Far Beyond LLC, the people behind Stars Beyond and Horizon!
 
 <table>
 <tr>
